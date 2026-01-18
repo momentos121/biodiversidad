@@ -1,0 +1,1450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Proyecto de Biodiversidad – Integrantes de la Tercera Fase : Josue Villafuerte-Juan Guaña-Alexander Zambrano-Josue Gracia</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f4f7f6;
+      color: #333;
+    }
+
+    header {
+      height: 100vh;
+      background: linear-gradient(135deg, #2ecc71, #27ae60);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header h2 {
+      font-size: 1.5rem;
+      font-weight: normal;
+      margin-bottom: 30px;
+    }
+
+    header a {
+      text-decoration: none;
+      background: white;
+      color: #27ae60;
+      padding: 15px 30px;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    header a:hover {
+      background: #eafaf1;
+    }
+
+    main {
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    main h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #27ae60;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+    }
+
+    .card h3 {
+      margin: 0;
+      color: #2c3e50;
+    }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+ 
+ <!-- INICIO -->
+<header>
+  <h1>Proyecto de Biodiversidad</h1>
+  <h2>Tercera Fase: "Acción por la Biodiversidad"</h2>
+  <p style="font-size:1.1rem; margin-top:10px;">
+    <strong>Integrantes del grupo:</strong><br>
+    Juan Guaña<br>
+    Alexander Zambrano<br>
+    Josue Villafuerte<br>
+    Josue Gracia
+  </p>
+  <a href="#materias">Ingresar al proyecto</a>
+</header>
+
+  <!-- CONTENIDO -->
+  <main id="materias">
+<script>
+  function mostrar(id) {
+    const secciones = document.querySelectorAll('.contenido');
+    secciones.forEach(sec => sec.style.display = 'none');
+    const activa = document.getElementById(id);
+    if (activa) activa.style.display = 'block';
+    activa.scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+    <h2>Áreas del Proyecto</h2>
+
+    <section class="grid">
+      <button class="card" onclick="mostrar('biologia')"><h3>Biología</h3></button>
+      <button class="card" onclick="mostrar('quimica')"><h3>Química</h3></button>
+      <button class="card" onclick="mostrar('historia')"><h3>Historia</h3></button>
+      <button class="card" onclick="mostrar('lengua')"><h3>Lengua y Literatura</h3></button>
+      <button class="card" onclick="mostrar('matematica')"><h3>Matemática</h3></button>
+      <button class="card" onclick="mostrar('fisica')"><h3>Física</h3></button>
+      <button class="card" onclick="mostrar('emprendimiento')"><h3>Emprendimiento</h3></button>
+      <button class="card" onclick="mostrar('ingles')"><h3>Inglés</h3></button>
+      <button class="card" onclick="mostrar('ofimatica')"><h3>Ofimática y en Línea</h3></button>
+      <button class="card" onclick="mostrar('sistemas operativos')"><h3>Sistemas Operativos</h3></button>
+      <button class="card" onclick="mostrar('soporte tecnico')"><h3>soporte tecnico</h3></button>
+    </section>
+
+    <section id="biologia" class="contenido" style="display:none; margin-top:60px;"> style="margin-top:60px;">
+  <h2>Biología – Proyecto de Reforestación Urbana y Rural</h2>
+
+  <h3>Proyecto de Reforestación Urbana y Rural</h3>
+  <h4>“Sembrando Vida, Cuidando el Futuro”</h4>
+
+  <h3>Justificación</h3>
+  <p>
+    La deforestación, el crecimiento urbano desordenado y las prácticas agrícolas inadecuadas han provocado la pérdida de áreas verdes tanto en zonas urbanas como rurales. Esta situación afecta la biodiversidad, la calidad del aire, la disponibilidad de agua y la calidad de vida de las personas.
+  </p>
+  <p>
+    El presente proyecto busca promover la reforestación urbana y rural como una acción concreta para proteger la biodiversidad, mitigar el cambio climático y fortalecer la conciencia ambiental en la comunidad.
+  </p>
+
+  <img src="https://onu-habitat.org/images/onu-habitat/blog/wb/grado-de-urbanizacion.jpg" alt="Grado de urbanización" style="max-width:100%; height:auto; border-radius:15px; margin:20px 0;">
+
+  <h3>Objetivo General</h3>
+  <p>
+    Promover la recuperación y conservación de áreas verdes en zonas urbanas y rurales mediante la siembra y cuidado de especies vegetales nativas, fomentando la participación comunitaria y la educación ambiental.
+  </p>
+
+  <h3>Objetivos Específicos</h3>
+  <ul>
+    <li>Reforestar espacios urbanos como parques, avenidas y áreas escolares.</li>
+    <li>Recuperar zonas rurales degradadas mediante la siembra de árboles nativos.</li>
+    <li>Concienciar a la comunidad sobre la importancia de la biodiversidad.</li>
+    <li>Mejorar la calidad del aire, del suelo y del paisaje natural.</li>
+    <li>Fomentar el trabajo colaborativo entre estudiantes, docentes y comunidad.</li>
+  </ul>
+
+  <h3>Alcance del Proyecto</h3>
+  <p>
+    Zona urbana: parques, veredas, patios escolares, áreas públicas sin vegetación.
+  </p>
+  <p>
+    Zona rural: terrenos erosionados, bordes de caminos, áreas cercanas a ríos o cultivos.
+  </p>
+  <p>
+    Beneficiarios: comunidad educativa, habitantes locales y el ecosistema.
+  </p>
+
+  <h3>Actividades Principales</h3>
+
+  <h4>Fase 1: Diagnóstico</h4>
+  <ul>
+    <li>Identificación de zonas que necesitan reforestación.</li>
+    <li>Análisis del tipo de suelo y clima.</li>
+    <li>Selección de especies adecuadas.</li>
+  </ul>
+
+  <h4>Fase 2: Planificación</h4>
+  <ul>
+    <li>Organización de equipos de trabajo.</li>
+    <li>Elaboración de cronograma.</li>
+    <li>Gestión de plantines y herramientas.</li>
+  </ul>
+
+  <h4>Fase 3: Reforestación</h4>
+  <ul>
+    <li>Preparación del terreno.</li>
+    <li>Siembra de árboles y plantas nativas.</li>
+    <li>Riego inicial y protección de los plantones.</li>
+  </ul>
+
+  <h4>Fase 4: Mantenimiento y Seguimiento</h4>
+  <ul>
+    <li>Riego periódico.</li>
+    <li>Control de plagas.</li>
+    <li>Evaluación del crecimiento de las plantas.</li>
+  </ul>
+
+  <h3>Especies Recomendadas</h3>
+  <p>
+    Árboles nativos, plantas ornamentales para zonas urbanas, especies frutales para zonas rurales, plantas que atraigan aves y polinizadores.
+  </p>
+
+  <h3>Recursos Necesarios</h3>
+  <h4>Materiales</h4>
+  <ul>
+    <li>Plantines y semillas.</li>
+    <li>Palas, picos y guantes.</li>
+    <li>Agua y fertilizantes naturales.</li>
+  </ul>
+
+  <h4>Humanos</h4>
+  <ul>
+    <li>Estudiantes.</li>
+    <li>Docentes.</li>
+    <li>Voluntarios de la comunidad.</li>
+  </ul>
+
+  <h3>Resultados Esperados</h3>
+  <ul>
+    <li>Comprensión profunda de los procesos químicos involucrados en la biodegradación.</li>
+    <li>Desarrollo del pensamiento científico y experimental.</li>
+    <li>Conciencia crítica sobre el uso de materiales contaminantes.</li>
+    <li>Promoción de hábitos responsables de consumo y reciclaje.</li>
+    <li>Reducción del impacto ambiental en la comunidad educativa.</li>
+    <li>Fortalecimiento del compromiso con la conservación de la biodiversidad.</li>
+  </ul>
+
+  <h3>Impacto Ambiental y Social</h3>
+  <ul>
+    <li>Reducción de la contaminación del aire.</li>
+    <li>Conservación del suelo y del agua.</li>
+    <li>Fortalecimiento del sentido de responsabilidad ambiental.</li>
+    <li>Participación activa de la comunidad en el cuidado del entorno.</li>
+  </ul>
+
+  <h3>Conclusión</h3>
+  <p>
+    La reforestación urbana y rural es una acción clave para la protección de la biodiversidad y el desarrollo sostenible. A través de este proyecto, se busca no solo sembrar árboles, sino también sembrar conciencia, compromiso y amor por la naturaleza en las presentes y futuras generaciones.
+  </p>
+</section>
+  <section id="quimica" class="contenido" style="display:none; margin-top:60px;">
+  <h2>Química – Proyecto sobre la Biodegradación de Materiales</h2>
+
+  <h3>Proyecto de Biodegradación de Materiales</h3>
+  <h4>“Transformando Residuos para Proteger la Biodiversidad”</h4>
+
+  <h3>Justificación</h3>
+  <p>
+    El uso excesivo de materiales no biodegradables como plásticos, metales y compuestos sintéticos ha generado un grave problema ambiental, afectando ecosistemas terrestres y acuáticos. Desde la química, la biodegradación se estudia como un proceso fundamental para reducir la contaminación y favorecer el equilibrio natural.
+  </p>
+  <p>
+    Este proyecto busca analizar y promover el uso de materiales biodegradables, comprendiendo los procesos químicos mediante los cuales ciertas sustancias pueden descomponerse de forma natural gracias a la acción de microorganismos, el agua, el oxígeno y otros factores ambientales.
+  </p>
+
+  <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxEQEhUSExAWFhUXFhgVGRgYGBoVEhgWFxgYFhgfGBgaHSggGBooHxcVITEhJSorLi4uFyEzODMuQyotLisBCgoKDg0OGxAQGjciHyE3NC0wLy8tLTYtKzIvNy03Ly8vNTUvLS0vNzAtLSsvNi01Ly8vLS0vNS0yLS0tNS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAcAAEAAgMBAQEAAAAAAAAAAAAABQYDBAcBAgj/xABEEAACAQMCBAMGAwMJBgcAAAABAgMABBESIQUGEzEiQVEHMmFxkaEUI4FCscEVM0NSYnKCsvAIU3OSouEWFyQ1g6PR/8QAGQEBAAMBAQAAAAAAAAAAAAAAAAIDBAEF/8QALBEAAgIBAgQFAgcAAAAAAAAAAAECAxESIQQxQVEyYaGx8BMUIiNxkcHR4f/aAAwDAQACEQMRAD8A7jSlKAUpSgFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKAUpSgFKUoBSlKA//9k=" alt="Biodegradación de materiales" style="max-width:100%; height:auto; border-radius:15px; margin:20px 0;">
+
+  <h3>Objetivo General</h3>
+  <p>
+    Comprender los procesos químicos de la biodegradación de materiales y su importancia en la reducción de la contaminación ambiental y la protección de la biodiversidad.
+  </p>
+
+  <h3>Objetivos Específicos</h3>
+  <ul>
+    <li>Identificar materiales biodegradables y no biodegradables.</li>
+    <li>Analizar las reacciones químicas involucradas en la biodegradación.</li>
+    <li>Evaluar el impacto ambiental de los residuos sólidos.</li>
+    <li>Promover el uso responsable de materiales amigables con el ambiente.</li>
+  </ul>
+
+  <h3>Fundamento Químico</h3>
+  <p>
+    La biodegradación es un proceso químico-natural mediante el cual los materiales orgánicos complejos se transforman progresivamente en sustancias más simples como agua, dióxido de carbono, metano y sales minerales. Este proceso ocurre gracias a la acción combinada de factores químicos, biológicos y ambientales.
+  </p>
+  <p>
+    Desde el punto de vista químico, intervienen reacciones de oxidación-reducción, hidrólisis, fermentación y despolimerización. En la oxidación, el oxígeno participa rompiendo enlaces químicos de largas cadenas orgánicas; en la hidrólisis, el agua actúa separando moléculas complejas en otras más simples.
+  </p>
+  <p>
+    Los polímeros naturales como la celulosa, el almidón y las proteínas se degradan con mayor facilidad debido a su estructura química. En cambio, los polímeros sintéticos como el polietileno o el PVC presentan enlaces altamente estables que dificultan su descomposición.
+  </p>
+  <p>
+    Los microorganismos, como bacterias y hongos, liberan enzimas específicas que catalizan estas reacciones químicas, acelerando la transformación de los residuos. La temperatura, el pH, la humedad y la presencia de oxígeno influyen directamente en la velocidad del proceso.
+  </p>
+
+  <h3>Actividades del Proyecto</h3>
+  <ul>
+    <li>Investigación teórica sobre materiales biodegradables y no biodegradables.</li>
+    <li>Clasificación de residuos sólidos según su composición química.</li>
+    <li>Experimentos sencillos de degradación usando residuos orgánicos.</li>
+    <li>Observación y registro del tiempo de degradación de distintos materiales.</li>
+    <li>Análisis comparativo entre plásticos convencionales y materiales biodegradables.</li>
+    <li>Elaboración de cuadros comparativos y gráficos explicativos.</li>
+    <li>Socialización de resultados mediante exposiciones o murales informativos.</li>
+  </ul>
+
+  <h3>Resultados Esperados</h3>
+  <ul>
+    <li>Mayor comprensión de los procesos químicos naturales.</li>
+    <li>Reducción del uso de materiales contaminantes.</li>
+    <li>Conciencia sobre el manejo adecuado de residuos.</li>
+    <li>Aporte a la conservación del medio ambiente.</li>
+  </ul>
+
+  <h3>Conclusión</h3>
+  <p>
+    Desde la química, la biodegradación de materiales representa una solución clave para disminuir la contaminación ambiental. Comprender estos procesos permite tomar decisiones responsables que favorecen la biodiversidad y el desarrollo sostenible.
+  </p>
+</section>
+<!-- ================== FÍSICA ================== -->
+<section id="fisica" class="contenido" style="display:none; margin-top:60px;">
+  <h2>Física – Mejoras Tecnológicas para Minimizar el Impacto Ambiental</h2>
+
+  <h3>Introducción</h3>
+  <p>
+    La física es una ciencia fundamental que estudia las leyes que rigen la materia, la energía y sus interacciones. Estos principios permiten comprender los fenómenos naturales y desarrollar tecnologías capaces de reducir el impacto ambiental generado por las actividades humanas.
+  </p>
+  <p>
+    A través del análisis del movimiento, la energía, el calor, la electricidad y las ondas, la física aporta soluciones técnicas orientadas a un uso más eficiente de los recursos naturales y a la disminución de la contaminación ambiental.
+  </p>
+
+  <h3>Justificación</h3>
+  <p>
+    El aumento del consumo energético, la quema de combustibles fósiles y la producción de residuos contaminantes han generado graves problemas ambientales como el calentamiento global, la contaminación del aire y la degradación de los ecosistemas.
+  </p>
+  <p>
+    Desde la física, es posible diseñar alternativas tecnológicas que optimicen el uso de la energía, reduzcan las pérdidas energéticas y disminuyan la emisión de gases contaminantes, contribuyendo así al desarrollo sostenible.
+  </p>
+
+  <img src="https://www.tecnologialibredeconflicto.org/wp-content/uploads/2017/05/MedioAmbiente-skull.jpg"
+       alt="Impacto ambiental"
+       style="max-width:100%; height:auto; border-radius:15px; margin:20px 0;">
+
+  <h3>Objetivo General</h3>
+  <p>
+    Proponer y analizar mejoras tecnológicas basadas en principios físicos que permitan minimizar el impacto ambiental y fomentar un uso responsable de la energía y los recursos naturales.
+  </p>
+
+  <h3>Objetivos Específicos</h3>
+  <ul>
+    <li>Analizar el papel de la física en el desarrollo de tecnologías sostenibles.</li>
+    <li>Identificar aplicaciones de la energía renovable desde los principios físicos.</li>
+    <li>Reducir el consumo energético mediante sistemas eficientes.</li>
+    <li>Promover el uso de tecnologías limpias en la vida cotidiana.</li>
+  </ul>
+
+  <h3>Principios Físicos Aplicados al Cuidado Ambiental</h3>
+
+  <h4>Conservación de la Energía</h4>
+  <p>
+    El principio de conservación de la energía establece que la energía no se crea ni se destruye, solo se transforma. Aplicar este principio permite diseñar sistemas que aprovechen al máximo la energía disponible, reduciendo desperdicios.
+  </p>
+
+  <h4>Transferencia de Calor</h4>
+  <p>
+    La conducción, convección y radiación son mecanismos mediante los cuales se transfiere el calor. Comprender estos procesos permite mejorar el aislamiento térmico de viviendas y edificios, reduciendo el consumo energético.
+  </p>
+
+  <h4>Electricidad y Magnetismo</h4>
+  <p>
+    Los principios de la electricidad y el magnetismo permiten el funcionamiento de motores eléctricos, generadores y sistemas de transporte eléctrico, los cuales producen menos contaminación que los motores de combustión interna.
+  </p>
+
+  <h3>Propuestas Tecnológicas para Minimizar el Impacto Ambiental</h3>
+
+  <h4>Energía Solar Fotovoltaica</h4>
+  <p>
+    La energía solar se basa en el efecto fotoeléctrico, mediante el cual la radiación solar incide sobre materiales semiconductores generando corriente eléctrica. Esta tecnología permite producir energía limpia, renovable y sin emisiones contaminantes.
+  </p>
+  <p>
+    La instalación de paneles solares en viviendas, instituciones educativas y espacios públicos reduce la dependencia de combustibles fósiles y disminuye la huella de carbono.
+  </p>
+
+  <h4>Energía Eólica</h4>
+  <p>
+    La energía eólica aprovecha la energía cinética del viento para generar electricidad. Los aerogeneradores transforman el movimiento del aire en energía mecánica y luego en energía eléctrica.
+  </p>
+  <p>
+    Esta fuente de energía es renovable, no produce residuos tóxicos y contribuye a la reducción de gases de efecto invernadero.
+  </p>
+
+  <h4>Iluminación LED</h4>
+  <p>
+    Las lámparas LED utilizan semiconductores que convierten la energía eléctrica en luz con alta eficiencia. A diferencia de las bombillas tradicionales, generan menos calor y consumen menos energía.
+  </p>
+  <p>
+    El uso de iluminación LED disminuye el consumo eléctrico y reduce la demanda energética a gran escala.
+  </p>
+
+  <h4>Transporte Eléctrico</h4>
+  <p>
+    Los vehículos eléctricos funcionan mediante motores eléctricos que convierten la energía eléctrica en energía mecánica. Estos motores presentan mayor eficiencia energética y producen menos contaminación sonora y atmosférica.
+  </p>
+  <p>
+    Su implementación contribuye a la reducción de emisiones de dióxido de carbono y mejora la calidad del aire.
+  </p>
+
+  <h4>Aerodinámica y Eficiencia</h4>
+  <p>
+    El estudio de la aerodinámica permite reducir la resistencia del aire en vehículos, disminuyendo el consumo de energía necesario para su desplazamiento.
+  </p>
+  <p>
+    Diseños aerodinámicos optimizados ayudan a reducir el gasto de combustible y las emisiones contaminantes.
+  </p>
+
+  <h4>Aislamiento Térmico en Edificaciones</h4>
+  <p>
+    El uso de materiales aislantes reduce la transferencia de calor entre el interior y el exterior de las edificaciones. Esto disminuye el uso de sistemas de calefacción y refrigeración.
+  </p>
+  <p>
+    Como resultado, se reduce el consumo energético y se disminuye el impacto ambiental.
+  </p>
+
+  <h3>Impacto Ambiental y Social</h3>
+  <p>
+    La aplicación de estas mejoras tecnológicas contribuye a la reducción de la contaminación, al uso responsable de la energía y a la conservación de los recursos naturales.
+  </p>
+  <p>
+    Además, fomenta la conciencia ambiental en la sociedad y promueve hábitos sostenibles en la vida cotidiana.
+  </p>
+
+  <h3>Conclusión</h3>
+  <p>
+    La física desempeña un papel fundamental en la protección del medio ambiente. Mediante la aplicación de sus principios, es posible desarrollar tecnologías eficientes que reduzcan el impacto ambiental y contribuyan a un futuro sostenible para las próximas generaciones.
+  </p>
+</section>
+<section id="matematica" class="contenido" style="display:none; margin-top:60px;">
+  <h2>Matemática – Proyecciones de Recuperación Ecológica</h2>
+
+  <h3>TEMA:</h3>
+  <p>
+    ELABORAR PROYECCIONES DE RECUPERACIÓN ECOLÓGICA CON ECUACIONES
+  </p>
+
+  <h3>1. Introducción</h3>
+  <p>
+    El Ecuador es uno de los países con mayor biodiversidad del mundo; sin embargo,
+    actividades como la deforestación, la expansión agrícola, la minería y la urbanización han
+    provocado la degradación de extensas áreas naturales. Frente a esta problemática, la
+    restauración ecológica se ha convertido en una estrategia clave para recuperar ecosistemas
+    degradados.
+  </p>
+  <p>
+    Este informe presenta una proyección de recuperación ecológica a partir de las áreas
+    restauradas, utilizando modelos matemáticos que permiten estimar el avance del proceso
+    en el tiempo y evaluar su sostenibilidad.
+  </p>
+
+  <h3>2. Objetivo general</h3>
+  <p>
+    Proyectar matemáticamente la recuperación ecológica de un ecosistema ecuatoriano a
+    partir del incremento progresivo de áreas restauradas (hectáreas), considerando las
+    limitaciones ambientales propias del territorio.
+  </p>
+
+  <h3>3. Contexto ecológico ecuatoriano</h3>
+  <p>En regiones como:</p>
+  <ul>
+    <li>la Costa ecuatoriana (bosques secos),</li>
+    <li>la Sierra (páramos y bosques andinos),</li>
+    <li>y la Amazonía (bosques húmedos),</li>
+  </ul>
+  <p>
+    los procesos de restauración presentan un crecimiento inicial rápido, pero con el tiempo se
+    desaceleran debido a factores como la capacidad del suelo, el clima y la intervención
+    humana. Por ello, el modelo logístico es el más adecuado para representar este
+    comportamiento.
+  </p>
+
+  <h3>4. Variables</h3>
+  <ul>
+    <li>A(t): área restaurada (en hectáreas) en el tiempo t</li>
+    <li>El proceso inicia con un área restaurada inicial.</li>
+    <li>Existe un límite máximo de restauración posible.</li>
+    <li>Se mantiene una intervención ambiental constante (reforestación, protección legal).</li>
+  </ul>
+
+  <h3>5. Formula usada</h3>
+  <p>Modelo de crecimiento logístico</p>
+  <p>
+    A(t) = K / 1 + ( (K − A) / A ) e<sup>−rt</sup>
+  </p>
+
+  <h3>6. Asignación de valores</h3>
+  <ul>
+    <li>K = 1.000 hectáreas</li>
+    <li>A = 100 hectáreas</li>
+    <li>r = 0,3</li>
+  </ul>
+
+  <h3>7. Desarrollo del proceso</h3>
+  <p>
+    A(t) = 1000 / 1 + ( (1000 − 100) / 100 ) e<sup>−0,3t</sup>
+  </p>
+  <p>
+    A(t) = 1000 / 1 + (9) e<sup>−0,3t</sup>
+  </p>
+
+  <h3>8. Cálculos Matemáticos</h3>
+
+  <h4>A. Proyección a 5 años</h4>
+  <p>
+    A(5) = 1000 / 1 + (9) e<sup>−1,5</sup> ≈ 332 hectáreas restauradas
+  </p>
+
+  <h4>B. Proyección a 10 años</h4>
+  <p>
+    A(10) = 1000 / 1 + (9) e<sup>−3</sup> ≈ 690 hectáreas restauradas
+  </p>
+
+  <h4>C. Proyección a 15 años</h4>
+  <p>
+    A(15) = 1000 / 1 + (9) e<sup>−4,5</sup> ≈ 910 hectáreas restauradas
+  </p>
+
+  <h3>9. Interpretación de los resultados</h3>
+  <ul>
+    <li>Durante los primeros años, la restauración avanza lentamente.</li>
+    <li>Entre los 5 y 10 años, el proceso se acelera significativamente.</li>
+    <li>A largo plazo, el crecimiento se desacelera y se aproxima al límite ambiental.</li>
+  </ul>
+
+  <h3>10. Conclusiones</h3>
+  <p>
+    La proyección matemática demuestra que la recuperación ecológica en el Ecuador es
+    viable si se mantienen acciones constantes de conservación. El modelo logístico representa
+    de forma precisa la dinámica real del proceso.
+  </p>
+</section>
+<section id="historia" class="contenido" style="display:none; margin-top:60px;">
+  <h2>Historia – Propuesta de Políticas de Conservación Inspiradas en Ejemplos Históricos</h2>
+
+  <img src="https://assets.isu.pub/document-structure/230818212217-78fbffbea71d4feed388960ea1317139/v1/18f52d95811dfda9222362fb7f4fc9e0.jpeg?width=720&quality=85%2C50"
+       alt="Historia y conservación ambiental"
+       style="max-width:100%; height:auto; border-radius:15px; margin:20px 0;">
+
+  <h3>TEMA:</h3>
+  <p>
+    Proponer políticas de conservación ambiental inspiradas en experiencias históricas de
+    protección de la naturaleza y gestión sostenible de los recursos naturales, analizando
+    prácticas del pasado que permitieron el equilibrio entre las sociedades humanas y su
+    entorno natural.
+  </p>
+
+  <h3>1. Introducción</h3>
+  <p>
+    Desde las primeras civilizaciones, el ser humano ha dependido directamente de la
+    naturaleza para su supervivencia. El acceso al agua, a los suelos fértiles, a los bosques y a
+    la fauna determinó el desarrollo económico, social y cultural de las sociedades antiguas.
+    Por esta razón, muchas civilizaciones comprendieron tempranamente la necesidad de
+    conservar los recursos naturales para garantizar su continuidad.
+  </p>
+  <p>
+    A lo largo de la historia, se han desarrollado normas, tradiciones y formas de organización
+    social que limitaron el uso indiscriminado de la naturaleza. Estas experiencias históricas
+    demuestran que la conservación ambiental no es una idea reciente, sino una práctica
+    profundamente ligada a la supervivencia humana.
+  </p>
+  <p>
+    En la actualidad, frente a problemas como el cambio climático, la pérdida de biodiversidad
+    y la degradación de ecosistemas, resulta indispensable analizar el pasado para extraer
+    enseñanzas que permitan construir políticas ambientales más justas, eficaces y
+    sostenibles.
+  </p>
+
+  <h3>2. Antecedentes históricos de conservación ambiental</h3>
+
+  <h4>2.1 Civilizaciones prehispánicas andinas</h4>
+  <p>
+    En el territorio andino, las civilizaciones prehispánicas desarrollaron una relación de respeto
+    con la naturaleza. Los incas y pueblos anteriores concebían a la Pachamama como un ser
+    vivo, proveedor de alimentos y protección, al cual se debía respeto y cuidado.
+  </p>
+  <p>
+    La agricultura en terrazas permitió evitar la erosión del suelo y aprovechar mejor el agua,
+    mientras que la diversificación de cultivos garantizaba la seguridad alimentaria sin agotar
+    los recursos. Estas prácticas demostraban un profundo conocimiento del entorno natural.
+  </p>
+  <p>
+    El principio del “ayni”, basado en la reciprocidad, promovía el trabajo colectivo y la
+    corresponsabilidad en el uso del territorio, evitando la explotación excesiva de los
+    ecosistemas.
+  </p>
+
+  <h4>2.2 Áreas sagradas y reservas naturales en la antigüedad</h4>
+  <p>
+    En distintas culturas antiguas, como la griega, romana y asiática, existieron espacios
+    naturales considerados sagrados. En estos lugares estaba prohibida la tala de árboles, la
+    caza indiscriminada y la alteración del entorno natural.
+  </p>
+  <p>
+    Estas áreas funcionaban como verdaderas reservas naturales, permitiendo la
+    regeneración de la flora y fauna. Aunque no existían leyes ambientales como en la
+    actualidad, las creencias religiosas y culturales cumplían una función de protección
+    ecológica.
+  </p>
+
+  <h4>2.3 Conservación durante la época moderna</h4>
+  <p>
+    Con el avance de la industrialización, la explotación de recursos naturales se intensificó,
+    generando impactos ambientales significativos. Como respuesta a esta situación, durante
+    el siglo XIX surgieron los primeros movimientos conservacionistas.
+  </p>
+  <p>
+    La creación de parques nacionales, como Yellowstone en 1872, marcó un hito en la
+    historia de la conservación ambiental, al establecer la protección legal de territorios
+    naturales frente a la explotación económica.
+  </p>
+
+  <h3>3. Problema histórico-ambiental en la actualidad</h3>
+  <p>
+    A pesar de las experiencias históricas de conservación, el modelo de desarrollo actual ha
+    priorizado el crecimiento económico por encima del equilibrio ambiental. La expansión
+    urbana, la minería, la deforestación y la agricultura intensiva han provocado la pérdida de
+    ecosistemas y especies.
+  </p>
+  <p>
+    Esta situación evidencia una desconexión entre la sociedad moderna y las prácticas
+    históricas de respeto hacia la naturaleza, lo que hace necesaria la formulación de políticas
+    que recuperen estos principios.
+  </p>
+
+  <h3>4. Propuesta de políticas de conservación ambiental</h3>
+
+  <h4>4.1 Política de protección de territorios estratégicos</h4>
+  <p>
+    Inspirada en las áreas sagradas antiguas y los parques nacionales modernos, esta política
+    propone fortalecer la protección legal de ecosistemas estratégicos, prohibiendo actividades
+    extractivas que pongan en riesgo la biodiversidad.
+  </p>
+
+  <h4>4.2 Política de manejo sostenible del suelo y del agua</h4>
+  <p>
+    Basada en las prácticas agrícolas históricas, esta política promueve el uso responsable del
+    suelo y del agua mediante técnicas tradicionales y modernas que eviten la degradación
+    ambiental.
+  </p>
+
+  <h4>4.3 Política de participación comunitaria</h4>
+  <p>
+    Siguiendo modelos históricos de organización social, se propone la participación activa de
+    las comunidades locales en la toma de decisiones ambientales, fomentando la
+    corresponsabilidad y el cuidado colectivo del territorio.
+  </p>
+
+  <h4>4.4 Política de educación ambiental con enfoque histórico</h4>
+  <p>
+    Esta política busca incorporar el estudio de experiencias históricas de conservación en el
+    sistema educativo, fortaleciendo la identidad cultural y el respeto por la naturaleza desde
+    edades tempranas.
+  </p>
+
+  <h3>5. Impacto esperado</h3>
+  <ul>
+    <li>Reducción de la degradación ambiental.</li>
+    <li>Recuperación progresiva de ecosistemas.</li>
+    <li>Fortalecimiento del vínculo entre sociedad y naturaleza.</li>
+    <li>Construcción de un modelo de desarrollo sostenible.</li>
+  </ul>
+
+  <h3>6. Conclusión</h3>
+  <p>
+    El análisis histórico demuestra que la conservación ambiental es posible cuando las
+    sociedades reconocen su dependencia de la naturaleza. Recuperar y adaptar estos
+    modelos históricos permite diseñar políticas más justas, sostenibles y coherentes con la
+    protección de la biodiversidad y el bienestar de las futuras generaciones.
+  </p>
+</section>
+<section id="lengua" class="contenido" style="display:none; margin-top:60px;">
+  <h2>Lengua y Literatura – Carta Editorial</h2>
+
+  <h3>TEMA:</h3>
+  <p>
+    Carta editorial dirigida a un medio de comunicación local sobre la importancia de la
+    conservación de la biodiversidad y la reforestación urbana y rural.
+  </p>
+
+  <h3>Carta Editorial</h3>
+
+  <p>
+    Señores editores del medio de comunicación local:
+  </p>
+
+  <p>
+    Reciban un cordial y respetuoso saludo. A través de la presente carta editorial, nos
+    dirigimos a ustedes con el objetivo de expresar una profunda reflexión y, al mismo
+    tiempo, un llamado urgente a la conciencia colectiva sobre la situación ambiental que
+    atraviesa nuestra comunidad y nuestro país en general.
+  </p>
+
+  <p>
+    El Ecuador es reconocido a nivel mundial por su extraordinaria biodiversidad. Nuestro
+    territorio alberga una gran variedad de ecosistemas, especies vegetales y animales,
+    muchos de ellos únicos en el planeta. Sin embargo, esta riqueza natural se encuentra
+    cada vez más amenazada por acciones humanas como la deforestación, la expansión
+    urbana descontrolada, la contaminación y el uso irresponsable de los recursos naturales.
+  </p>
+
+  <p>
+    En las zonas urbanas, la reducción de áreas verdes ha generado consecuencias visibles
+    como el aumento de la temperatura, la contaminación del aire y la pérdida de espacios
+    naturales que cumplen una función esencial en la salud ambiental y social. De manera
+    similar, en las zonas rurales, la tala indiscriminada y la explotación intensiva del suelo
+    han provocado la degradación de ecosistemas que tardan décadas en recuperarse.
+  </p>
+
+  <p>
+    Frente a esta realidad, la reforestación urbana y rural se presenta como una acción
+    concreta, viable y necesaria para mitigar los efectos del deterioro ambiental. Plantar
+    árboles no solo contribuye a la recuperación de la biodiversidad, sino que también
+    fortalece la calidad de vida de las personas, mejora el paisaje, protege los suelos y
+    regula el clima local.
+  </p>
+
+  <p>
+    Consideramos fundamental que los medios de comunicación locales desempeñen un
+    papel activo en la difusión de información ambiental, ya que tienen la capacidad de
+    sensibilizar a la población y promover una cultura de respeto y cuidado hacia la
+    naturaleza. Informar, educar y generar debate son acciones clave para motivar cambios
+    reales en la sociedad.
+  </p>
+
+  <p>
+    Asimismo, es importante destacar el rol de las instituciones educativas, las autoridades
+    locales y la ciudadanía en general. La conservación ambiental no es responsabilidad de
+    un solo sector, sino una tarea compartida que requiere compromiso, participación y
+    continuidad en el tiempo.
+  </p>
+
+  <p>
+    Desde este espacio, invitamos a que se impulsen campañas de reforestación,
+    programas de educación ambiental y políticas públicas que protejan las áreas verdes
+    existentes y fomenten la creación de nuevos espacios naturales, tanto en la ciudad
+    como en el campo.
+  </p>
+
+  <p>
+    Confiamos en que este medio de comunicación, consciente de su influencia social,
+    contribuirá a visibilizar esta problemática y a promover acciones que favorezcan la
+    protección de la biodiversidad y el desarrollo sostenible de nuestra comunidad.
+  </p>
+
+  <p>
+    Sin otro particular, agradecemos la atención prestada a la presente carta editorial y
+    reiteramos la importancia de actuar hoy para garantizar un futuro ambientalmente sano
+    para las próximas generaciones.
+  </p>
+
+  <p>
+    Atentamente,
+    <br><br>
+
+    Los Integrantes del Proyecto de Biodiversidad GUAÑA-GRACIA-ZAMBRANO-VILLAFUERTE – Tercera Fase
+    <br>
+    “Acción por la Biodiversidad”
+  </p>
+</section>
+<section id="emprendimiento" class="contenido" style="display:none; margin-top:60px;">
+  <h2>Emprendimiento – Simulación de una Feria de Productos Sostenibles</h2>
+
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzGXZFAhAONAsNuRiRLWx1EpXYKLZwfXbAdg&s"
+       alt="Feria de productos sostenibles"
+       style="max-width:100%; height:auto; border-radius:15px; margin:20px 0;">
+
+  <h3>TEMA:</h3>
+  <p>
+    Simulación de una feria de productos sostenibles como estrategia de emprendimiento
+    ambiental y promoción de la economía responsable.
+  </p>
+
+  <h3>1. Introducción</h3>
+  <p>
+    El emprendimiento sostenible surge como una respuesta a los problemas ambientales,
+    sociales y económicos que enfrenta la sociedad actual. Este tipo de emprendimiento
+    busca generar ingresos sin comprometer los recursos naturales, promoviendo prácticas
+    responsables que respeten el medio ambiente y fomenten el desarrollo local.
+  </p>
+  <p>
+    En este contexto, la simulación de una feria de productos sostenibles permite visualizar
+    cómo la economía y la conservación ambiental pueden integrarse de manera armónica,
+    incentivando el consumo responsable y la producción ecológica.
+  </p>
+
+  <h3>2. Descripción general de la feria sostenible</h3>
+  <p>
+    La feria de productos sostenibles se plantea como un evento comunitario que reúne a
+    emprendedores locales, productores rurales, artesanos y pequeños negocios que
+    ofrecen productos elaborados bajo criterios de sostenibilidad ambiental, social y
+    económica.
+  </p>
+  <p>
+    El objetivo principal de la feria es promover alternativas de consumo que reduzcan el
+    impacto ambiental, impulsen la economía local y fortalezcan la conciencia ecológica de
+    la población.
+  </p>
+
+  <h3>3. Organización de la feria</h3>
+  <p>
+    La feria se organiza en diferentes stands temáticos, cada uno enfocado en un tipo
+    específico de producto sostenible. La distribución del espacio busca facilitar la
+    circulación de los visitantes y fomentar la interacción directa entre productores y
+    consumidores.
+  </p>
+
+  <h4>3.1 Stands de productos ofrecidos</h4>
+  <ul>
+    <li>
+      <strong>Productos agrícolas orgánicos:</strong> frutas, verduras y hortalizas cultivadas
+      sin el uso de pesticidas ni fertilizantes químicos, respetando los ciclos naturales del
+      suelo.
+    </li>
+    <li>
+      <strong>Productos reciclados y reutilizados:</strong> artesanías, accesorios y objetos
+      decorativos elaborados a partir de materiales reciclados como plástico, vidrio,
+      cartón y textiles.
+    </li>
+    <li>
+      <strong>Productos ecológicos de uso diario:</strong> jabones naturales, detergentes
+      biodegradables, bolsas reutilizables y envases sostenibles.
+    </li>
+    <li>
+      <strong>Emprendimientos forestales sostenibles:</strong> venta de plantas nativas,
+      semillas, macetas biodegradables y kits de reforestación.
+    </li>
+  </ul>
+
+  <h3>4. Público objetivo</h3>
+  <p>
+    La feria está dirigida a familias, estudiantes, docentes, autoridades locales y ciudadanos
+    interesados en el cuidado del medio ambiente. También busca atraer a personas que
+    desean apoyar la producción local y conocer alternativas sostenibles para su vida diaria.
+  </p>
+
+  <h3>5. Estrategias de comercialización</h3>
+  <p>
+    Para promover la feria, se implementan estrategias de difusión como afiches,
+    publicaciones en redes sociales, invitaciones a instituciones educativas y anuncios en
+    medios de comunicación locales.
+  </p>
+  <p>
+    Durante la feria, los emprendedores ofrecen demostraciones en vivo, degustaciones y
+    explicaciones sobre el proceso de elaboración de sus productos, fortaleciendo la
+    confianza del consumidor.
+  </p>
+
+  <h3>6. Impacto económico</h3>
+  <p>
+    La feria permite a los emprendedores generar ingresos directos, reducir intermediarios y
+    posicionar sus productos en el mercado local. Además, fomenta el desarrollo de
+    microemprendimientos que pueden crecer y consolidarse con el tiempo.
+  </p>
+
+  <h3>7. Impacto ambiental</h3>
+  <p>
+    Desde el punto de vista ambiental, la feria promueve la reducción de residuos, el uso
+    responsable de los recursos naturales y la conservación de la biodiversidad. Al incentivar
+    el consumo de productos sostenibles, se disminuye la presión sobre los ecosistemas.
+  </p>
+
+  <h3>8. Impacto social</h3>
+  <p>
+    La feria fortalece la participación comunitaria, genera espacios de aprendizaje y fomenta
+    una cultura de respeto hacia el medio ambiente. También contribuye a la educación
+    ambiental al sensibilizar a la población sobre la importancia de adoptar hábitos
+    sostenibles.
+  </p>
+
+  <h3>9. Proyección del emprendimiento</h3>
+  <p>
+    A largo plazo, la feria de productos sostenibles puede convertirse en un evento periódico,
+    consolidándose como una plataforma de apoyo permanente para emprendedores
+    ecológicos y un referente local de economía sostenible.
+  </p>
+
+  <h3>10. Conclusión</h3>
+  <p>
+    La simulación de una feria de productos sostenibles demuestra que es posible generar
+    emprendimientos económicamente viables sin dañar el medio ambiente. Este tipo de
+    iniciativas contribuye al desarrollo local, fortalece la conciencia ambiental y promueve un
+    modelo de consumo responsable y sostenible.
+  </p>
+</section>
+
+<section id="ingles" class="contenido" style="display:none; margin-top:60px;">
+  <h2>English – Conversation about Biodiversity Conservation</h2>
+
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6tkAv8E0acAm0FIVAktL_9TiWIMbQk_DeZw&s"
+       alt="Biodiversity conservation"
+       style="max-width:100%; height:auto; border-radius:15px; margin:20px 0;">
+
+  <h3>Title: “Protecting Biodiversity Together”</h3>
+
+  <h3>Introduction</h3>
+  <p>
+    This conversation focuses on the importance of biodiversity conservation and the role
+    of young people in protecting the environment. The characters discuss environmental
+    problems and propose actions to protect ecosystems.
+  </p>
+
+  <h3>Characters</h3>
+  <ul>
+    <li>Zambrano</li>
+    <li>Gracia</li>
+    <li>Villafuerte</li>
+    <li>Guaña</li>
+  </ul>
+
+  <h3>Conversation</h3>
+
+  <p><strong>Zambrano:</strong><br>
+    Good morning, everyone. Today our teacher asked us to talk about biodiversity
+    conservation. I think it is a very important topic for our community and our country.
+  </p>
+
+  <p><strong>Gracia:</strong><br>
+    Yes, I agree. Biodiversity means all the different plants, animals, and ecosystems that
+    exist around us. Ecuador is one of the most biodiverse countries in the world, but many
+    species are in danger.
+  </p>
+
+  <p><strong>Villafuerte:</strong><br>
+    That is true. Human activities like deforestation, pollution, and illegal hunting are
+    destroying natural habitats. If we do not act now, many species could disappear forever.
+  </p>
+
+  <p><strong>Guaña:</strong><br>
+    I think people sometimes forget that biodiversity is essential for our survival. Plants
+    produce oxygen, animals help maintain balance, and ecosystems provide food and water.
+  </p>
+
+  <p><strong>Zambrano:</strong><br>
+    Exactly. For example, forests help regulate the climate and protect the soil. When trees
+    are cut down, we see problems like erosion, floods, and climate change.
+  </p>
+
+  <p><strong>Gracia:</strong><br>
+    And rivers and oceans are also affected. Pollution kills fish and other organisms. This not
+    only damages nature, but also affects people who depend on these resources.
+  </p>
+
+  <p><strong>Villafuerte:</strong><br>
+    So the question is: what can we do as students to help protect biodiversity?
+  </p>
+
+  <p><strong>Guaña:</strong><br>
+    We can start with small actions. For example, reducing waste, recycling, and avoiding
+    plastic can make a difference.
+  </p>
+
+  <p><strong>Zambrano:</strong><br>
+    We can also participate in reforestation projects. Planting trees helps restore ecosystems
+    and provides habitats for animals.
+  </p>
+
+  <p><strong>Gracia:</strong><br>
+    Education is very important too. If people understand why biodiversity matters, they are
+    more likely to protect it.
+  </p>
+
+  <p><strong>Villafuerte:</strong><br>
+    Another idea is supporting sustainable products and local producers. This reduces
+    environmental impact and helps the economy.
+  </p>
+
+  <p><strong>Guaña:</strong><br>
+    Yes, and we should respect protected areas like national parks. These places exist to
+    conserve species and ecosystems.
+  </p>
+
+  <p><strong>Zambrano:</strong><br>
+    Sometimes people think one person cannot change anything, but that is not true.
+    Collective action starts with individual responsibility.
+  </p>
+
+  <p><strong>Gracia:</strong><br>
+    I believe the future depends on our decisions today. If we protect biodiversity now,
+    future generations will have a healthy planet.
+  </p>
+
+  <p><strong>Villafuerte:</strong><br>
+    If we do nothing, climate change and extinction will continue to increase. That is why
+    conservation is urgent.
+  </p>
+
+  <p><strong>Guaña:</strong><br>
+    In conclusion, biodiversity conservation is not only an environmental issue, it is a social
+    and economic issue too.
+  </p>
+
+  <p><strong>Zambrano:</strong><br>
+    We all share the same planet, so we all have the responsibility to protect it.
+  </p>
+
+  <p><strong>Gracia:</strong><br>
+    Let’s commit to caring for nature and promoting sustainable actions.
+  </p>
+
+  <p><strong>Villafuerte:</strong><br>
+    Together, we can make a positive change.
+  </p>
+
+  <p><strong>Guaña:</strong><br>
+    Yes, protecting biodiversity means protecting life itself.
+  </p>
+
+</section>
+<section id="soporte tecnico" class="contenido" style="display:none; margin-top:60px;">
+  <h2>Soporte Técnico y Redes – Tecnologías de Redes Sostenibles</h2>
+
+  <img src="https://youtopiaecuador.com/content/images/size/w1200/wordpress/2023/04/ENERGIAS-RENOVABLES--scaled-e1681441347496.jpg"
+       alt="Energías renovables para redes sostenibles"
+       style="max-width:100%; height:auto; border-radius:15px; margin:20px 0;">
+
+  <h3>Tema</h3>
+  <p>
+    Investigación sobre tecnologías de redes sostenibles y el uso de energías limpias
+    aplicadas a las telecomunicaciones rurales como estrategia para reducir el impacto
+    ambiental y mejorar el acceso a la conectividad en zonas remotas.
+  </p>
+
+  <h3>Introducción</h3>
+  <p>
+    Las telecomunicaciones son fundamentales para el desarrollo social y económico de cualquier
+    comunidad. Sin embargo, en áreas rurales y remotas, la conexión a internet y la cobertura
+    de redes de datos muchas veces dependen de infraestructuras costosas y de fuentes de energía
+    no sostenibles, como generadores diésel o combustibles fósiles.
+  </p>
+  <p>
+    En respuesta a esta realidad, en los últimos años se han desarrollado tecnologías de redes
+    sostenibles que integran energías limpias, eficiencia energética y soluciones técnicas
+    capaces de llevar conectividad de forma más ecológica, económica y accesible.
+  </p>
+  <p>
+    Este enfoque no solo reduce el impacto ambiental, sino que también contribuye a cerrar la
+    brecha digital entre zonas urbanas y rurales, impulsando la educación, la salud, el comercio
+    y la participación ciudadana.
+  </p>
+
+  <h3>¿Qué son las redes sostenibles?</h3>
+  <p>
+    Las redes sostenibles son sistemas de comunicación de datos diseñados para reducir el
+    consumo de energía, utilizar fuentes renovables y emplear tecnologías eficientes que
+    minimicen las emisiones de gases de efecto invernadero y otros contaminantes.
+  </p>
+  <p>
+    Estas redes no solo contemplan el uso de energía limpia, sino también la optimización de
+    dispositivos, la reducción de desperdicios electrónicos y la capacidad de funcionar de
+    manera autosuficiente en contextos donde la red eléctrica convencional es limitada o
+    inexistente.
+  </p>
+
+  <h3>Energías limpias aplicadas a telecomunicaciones rurales</h3>
+
+  <h4>1. Energía solar</h4>
+  <p>
+    La energía solar fotovoltaica aprovecha la radiación del sol para generar electricidad,
+    lo que la convierte en una opción ideal para alimentar equipos de telecomunicaciones en
+    zonas sin acceso a la red eléctrica.
+  </p>
+  <p>
+    Los paneles solares son fáciles de instalar, requieren poco mantenimiento y pueden
+    funcionar de manera independiente utilizando baterías para almacenar energía y garantizar
+    el funcionamiento nocturno o en días nublados.
+  </p>
+  <p>
+    En muchos proyectos rurales, la energía solar ha permitido operar antenas, estaciones
+    base, repetidores y equipos de red sin necesidad de combustibles fósiles.
+  </p>
+
+  <h4>2. Energía eólica</h4>
+  <p>
+    La energía eólica se obtiene mediante aerogeneradores que transforman el movimiento del
+    viento en energía eléctrica. Este tipo de energía es especialmente útil en regiones donde
+    los vientos son constantes y fuertes.
+  </p>
+  <p>
+    Los sistemas eólicos de pequeña escala pueden complementar o sustituir a la energía solar,
+    especialmente durante temporadas en las que la radiación solar es menor.
+  </p>
+  <p>
+    Combinado con paneles solares y baterías, los aerogeneradores permiten crear sistemas
+    híbridos más estables y confiables para las telecomunicaciones rurales.
+  </p>
+
+  <h4>3. Sistemas híbridos (solar + eólico)</h4>
+  <p>
+    Los sistemas híbridos aprovechan dos o más fuentes de energía renovable para asegurar
+    un suministro constante y eficiente. Por ejemplo, cuando no hay sol pero sí viento, los
+    aerogeneradores pueden continuar generando energía.
+  </p>
+  <p>
+    Estos sistemas se combinan con bancos de baterías, inversores y controladores de carga
+    que regulan el flujo energético y garantizan el funcionamiento continuo de los equipos
+    de red sin interrupciones.
+  </p>
+
+  <h3>Tecnologías de red de bajo consumo</h3>
+
+  <h4>Redes inalámbricas rurales</h4>
+  <p>
+    Las tecnologías inalámbricas, como enlaces punto a punto (PtP) y punto multipunto (PtMP),
+    permiten conectar comunidades rurales con menor infraestructura física y menor consumo de
+    energía, comparado con las redes cableadas tradicionales.
+  </p>
+  <p>
+    El uso de antenas de largo alcance, redes comunitarias gestionadas por los propios
+    habitantes y sistemas de acceso Wi-Fi de baja potencia facilita la conectividad en zonas
+    dispersas.
+  </p>
+
+  <h4>Redes móviles eficientes (LTE y 5G)</h4>
+  <p>
+    Las generaciones modernas de redes móviles, como LTE y 5G, están diseñadas para ser
+    más eficientes energéticamente. Las estaciones base modernas incorporan modos de
+    ahorro de energía, antenas inteligentes y algoritmos que optimizan el uso de recursos.
+  </p>
+  <p>
+    En entornos rurales, estas tecnologías se pueden adaptar para reducir el consumo
+    innecesario de energía, manteniendo un servicio de calidad sin comprometer la
+    sostenibilidad.
+  </p>
+
+  <h4>Internet de las Cosas (IoT) y sensores remotos</h4>
+  <p>
+    Los dispositivos IoT permiten monitorear el estado de las redes, el rendimiento de los
+    equipos y las condiciones ambientales mediante sensores de bajo consumo. Esta
+    información facilita el soporte técnico y la gestión remota eficiente, evitando
+    desplazamientos innecesarios.
+  </p>
+  <p>
+    Además, los sensores de IoT pueden integrarse con sistemas de energía renovable para
+    optimizar el uso de paneles solares y aerogeneradores según las necesidades reales.
+  </p>
+
+  <h3>Rol del soporte técnico en redes sostenibles</h3>
+  <p>
+    El soporte técnico cumple un papel fundamental en la implementación y mantenimiento de
+    redes sostenibles. Los técnicos deben estar capacitados en áreas como:
+  </p>
+  <ul>
+    <li>Instalación y configuración de paneles solares, inversores y sistemas híbridos.</li>
+    <li>Gestión de redes inalámbricas rurales de bajo consumo.</li>
+    <li>Monitoreo de desempeño y corrección de fallas desde centros de control remoto.</li>
+    <li>Mantenimiento preventivo con criterios de sostenibilidad ambiental.</li>
+    <li>Medición y análisis de consumo energético para optimizar recursos.</li>
+  </ul>
+  <p>
+    Además, el soporte técnico debe promover prácticas de reciclaje de equipos,
+    reutilización de componentes y disposición adecuada de residuos electrónicos.
+  </p>
+
+  <h3>Beneficios de las telecomunicaciones sostenibles</h3>
+  <ul>
+    <li>Acceso a internet y servicios de comunicación en zonas rurales sin energía eléctrica.</li>
+    <li>Reducción de emisiones de gases de efecto invernadero.</li>
+    <li>Menor dependencia de combustibles fósiles.</li>
+    <li>Fomento del desarrollo socioeconómico con enfoque sostenible.</li>
+    <li>Capacitación local para el mantenimiento de tecnologías limpias.</li>
+    <li>Fortalecimiento de la resiliencia comunitaria ante desastres.</li>
+  </ul>
+
+  <h3>Conclusión</h3>
+  <p>
+    La integración de tecnologías de redes sostenibles y energías limpias en las
+    telecomunicaciones rurales representa una solución innovadora y responsable para reducir
+    la brecha digital y fomentar el desarrollo. Desde el soporte técnico, estas soluciones
+    requieren conocimientos especializados que permitan garantizar la eficiencia, la
+    durabilidad de los sistemas y el menor impacto ambiental posible, contribuyendo al
+    bienestar general y al desarrollo sostenible.
+  </p>
+</section>
+<section id="sistemas operativos" class="contenido" style="display:none; margin-top:60px;">
+  <h2>sistemas operativos y redes – Guía de Mantenimiento Preventivo de Equipos</h2>
+
+  <img src="https://www.cegid.com/ib/wp-content/uploads/sites/3/2023/01/CEG-VAL-Blog-tipos-mantenimiento.jpg"
+       alt="Mantenimiento preventivo"
+       style="max-width:100%; height:auto; border-radius:15px; margin:20px 0;">
+
+  <h3>Introducción</h3>
+  <p>
+    El mantenimiento preventivo es un conjunto de acciones planificadas que se realizan de forma periódica con el fin de conservar los equipos en óptimas condiciones, evitar fallas inesperadas, prolongar su vida útil y asegurar un funcionamiento eficiente. Este tipo de mantenimiento es fundamental para cualquier ambiente tecnológico, especialmente en contextos de redes, servidores, computadoras y dispositivos de telecomunicaciones.
+  </p>
+  <p>
+    En esta guía, se presentan los pasos, procedimientos, recomendaciones y buenas prácticas que los estudiantes deben seguir para implementar un mantenimiento preventivo efectivo. El propósito es que los equipos funcionen correctamente, se minimicen las interrupciones en el servicio y se reduzcan los costos asociados a reparaciones de emergencia o reemplazos prematuros.
+  </p>
+
+  <h3>1. ¿Qué es el mantenimiento preventivo?</h3>
+  <p>
+    El mantenimiento preventivo es un conjunto de actividades que se ejecutan antes de que ocurra una falla. Su objetivo es conservar el buen estado de los equipos mediante inspecciones regulares, limpieza, verificación de componentes, actualización de software y detección temprana de posibles problemas.
+  </p>
+  <p>
+    A diferencia del mantenimiento correctivo, que se hace cuando el equipo ya presentó una falla, el preventivo busca anticiparse a los problemas y asegurar que los dispositivos funcionen por un mayor tiempo sin interrupciones.
+  </p>
+
+  <h3>2. Beneficios del mantenimiento preventivo</h3>
+  <ul>
+    <li>Mejora del rendimiento de los equipos.</li>
+    <li>Reducción de fallas inesperadas.</li>
+    <li>Disminución de costos por reparaciones urgentes.</li>
+    <li>Mayor vida útil de los dispositivos.</li>
+    <li>Ambiente de trabajo y estudio más estable.</li>
+    <li>Mayor seguridad de datos y equipos.</li>
+  </ul>
+
+  <h3>3. Elementos básicos para el mantenimiento preventivo</h3>
+  <p>
+    Antes de comenzar con las actividades específicas, los estudiantes deben conocer y preparar los siguientes elementos:
+  </p>
+  <ul>
+    <li><strong>Manual de usuario del equipo:</strong> Documento que contiene las especificaciones y recomendaciones del fabricante.</li>
+    <li><strong>Lista de verificación:</strong> Checklist con las tareas que se deben realizar en cada mantenimiento.</li>
+    <li><strong>Herramientas básicas:</strong> Destornilladores, aire comprimido, brochas suaves, paños de microfibra, alcohol isopropílico, entre otros.</li>
+    <li><strong>Software de diagnóstico:</strong> Programas para comprobar el estado de los discos duros, memoria RAM, temperatura, etc.</li>
+    <li><strong>Registro de mantenimiento:</strong> Documento donde se anota cada intervención, fecha, observaciones y resultados.</li>
+  </ul>
+
+  <h3>4. Frecuencia del mantenimiento preventivo</h3>
+  <p>
+    La frecuencia con la que se debe realizar el mantenimiento preventivo depende del tipo de equipo y el entorno en el que se utiliza. A continuación algunas recomendaciones generales:
+  </p>
+  <ul>
+    <li><strong>Equipos de uso diario intenso:</strong> cada 1 a 2 meses.</li>
+    <li><strong>Servidores y dispositivos de red:</strong> cada 1 a 3 meses.</li>
+    <li><strong>Equipos de uso moderado:</strong> cada 3 a 6 meses.</li>
+    <li><strong>Equipos de almacenamiento masivo:</strong> cada 3 meses con revisión de integridad de discos.</li>
+  </ul>
+
+  <h3>5. Actividades de mantenimiento preventivo</h3>
+
+  <h4>5.1 Inspección visual</h4>
+  <p>
+    Revisa visualmente los dispositivos en busca de señales de daño físico, cables sueltos, polvo acumulado, conectores oxidados o piezas mal colocadas. Esto permite detectar problemas evidentes antes de que afecten el funcionamiento.
+  </p>
+
+  <h4>5.2 Limpieza externa</h4>
+  <p>
+    Utiliza aire comprimido y paños de microfibra para eliminar el polvo y la suciedad de la superficie externa de los equipos, teclados, puertos y ventiladores. Evita el uso de líquidos directamente sobre los componentes.
+  </p>
+
+  <h4>5.3 Limpieza interna</h4>
+  <p>
+    Según el tipo de equipo, abre la carcasa con cuidado (siempre siguiendo las instrucciones del fabricante) y retira el polvo acumulado en ventiladores, disipadores, tarjetas de circuito y fuentes de poder. Esto ayuda a prevenir sobrecalentamiento y fallas térmicas.
+  </p>
+
+  <h4>5.4 Verificación de conexiones y cables</h4>
+  <p>
+    Asegúrate de que todos los cables estén bien conectados y en buen estado. Los cables dañados pueden causar interrupciones en la red o fallas intermitentes.
+  </p>
+
+  <h4>5.5 Actualización de software</h4>
+  <p>
+    Mantén el sistema operativo, controladores y aplicaciones actualizados. Las actualizaciones no solo traen mejoras, sino que también corrigen errores y vulnerabilidades de seguridad.
+  </p>
+
+  <h4>5.6 Comprobación de discos duros y almacenamiento</h4>
+  <p>
+    Utiliza herramientas de diagnóstico para verificar la integridad de los discos duros, la presencia de sectores dañados y el consumo de espacio. Realiza respaldos periódicos antes de cualquier problema.
+  </p>
+
+  <h4>5.7 Revisión de rendimiento del sistema</h4>
+  <p>
+    Revisa la velocidad de arranque, el uso de memoria RAM, temperatura de la CPU y otras métricas mediante software especializado. Esto permite detectar cuellos de botella o sobrecargas.
+  </p>
+
+  <h3>6. Buenas prácticas durante el mantenimiento</h3>
+  <p>
+    A continuación algunas recomendaciones que los estudiantes deben tener en cuenta:
+  </p>
+  <ul>
+    <li>No manipules componentes si no estás seguro de cómo hacerlo; pide ayuda a un docente o técnico.</li>
+    <li>Siempre desconecta el equipo de la corriente eléctrica antes de abrirlo.</li>
+    <li>Mantén un registro escrito de cada mantenimiento realizado.</li>
+    <li>Etiqueta los cables y componentes si los quitas para evitar confusiones al volver a instalarlos.</li>
+    <li>Evita tocar partes sensibles como chips o circuitos sin protección antiestática.</li>
+  </ul>
+
+  <h3>7. Monitoreo y evaluación</h3>
+  <p>
+    Después de realizar las actividades de mantenimiento, es importante observar el comportamiento del equipo.
+  </p>
+  <ul>
+    <li>¿El equipo enciende correctamente?</li>
+    <li>¿Se eliminó el ruido excesivo de ventiladores?</li>
+    <li>¿Mejoró la velocidad de respuesta?</li>
+    <li>¿Hay menos errores o fallas después del mantenimiento?</li>
+  </ul>
+
+  <h3>8. Conclusión</h3>
+  <p>
+    El mantenimiento preventivo es una herramienta esencial para asegurar que los equipos de red,
+    computadoras y dispositivos tecnológicos funcionen de forma óptima y por el mayor tiempo
+    posible. Al aplicar estos procedimientos de forma regular, los estudiantes desarrollan
+    habilidades técnicas, fomentan la responsabilidad y contribuyen a un entorno tecnológico
+    más eficiente y sostenible.
+  </p>
+</section>
+<section id="ofimatica" class="contenido" style="display:none; margin-top:60px;">
+  <h2>Ofimática y en Línea – Informe Ejecutivo</h2>
+
+  <h3>Informe Ejecutivo del Proyecto de Biodiversidad</h3>
+  <h4>Resultados, Análisis y Conclusiones Generales</h4>
+
+  <h3>1. Introducción</h3>
+  <p>
+    El presente informe ejecutivo ha sido elaborado utilizando herramientas de ofimática,
+    principalmente Microsoft Word, con el objetivo de sistematizar, analizar y presentar los
+    resultados obtenidos durante el desarrollo del Proyecto de Biodiversidad – Tercera Fase:
+    “Acción por la Biodiversidad”.
+  </p>
+  <p>
+    Este documento permite comunicar de forma clara y estructurada los avances alcanzados,
+    los impactos generados y las conclusiones finales, facilitando la toma de decisiones y la
+    evaluación del proyecto por parte de docentes, estudiantes y comunidad educativa.
+  </p>
+
+  <h3>2. Objetivo del Informe Ejecutivo</h3>
+  <p>
+    Presentar de manera sintética y organizada los resultados del proyecto interdisciplinario,
+    utilizando recursos ofimáticos como tablas, gráficos y esquemas elaborados en Word,
+    demostrando el uso correcto de herramientas digitales para la comunicación académica.
+  </p>
+
+  <h3>3. Herramientas Ofimáticas Utilizadas</h3>
+  <ul>
+    <li>Microsoft Word para la redacción y diseño del informe.</li>
+    <li>Tablas para organizar datos cuantitativos y cualitativos.</li>
+    <li>Gráficos estadísticos para visualizar resultados.</li>
+    <li>Encabezados, estilos y numeración automática.</li>
+    <li>Inserción de imágenes y diagramas.</li>
+  </ul>
+
+  <h3>4. Resultados Obtenidos</h3>
+
+  <h4>4.1 Resultados Ambientales</h4>
+  <p>
+    El proyecto permitió evidenciar una mejora significativa en la conciencia ambiental de los
+    estudiantes y la comunidad. Las actividades de reforestación, análisis de biodegradación
+    y propuestas tecnológicas contribuyeron a una comprensión integral de la biodiversidad.
+  </p>
+
+  <h4>4.2 Resultados Educativos</h4>
+  <p>
+    Se fortalecieron competencias digitales, investigativas y colaborativas. Los estudiantes
+    desarrollaron habilidades en redacción formal, análisis de datos y uso responsable de
+    herramientas ofimáticas.
+  </p>
+
+  <h3>5. Tabla de Resultados Generales</h3>
+  <p>Ejemplo de tabla elaborada en Microsoft Word:</p>
+
+  <table border="1" cellpadding="10" cellspacing="0" style="border-collapse:collapse; width:100%;">
+    <tr>
+      <th>Área</th>
+      <th>Actividad</th>
+      <th>Resultado</th>
+      <th>Impacto</th>
+    </tr>
+    <tr>
+      <td>Biología</td>
+      <td>Reforestación</td>
+      <td>Áreas verdes recuperadas</td>
+      <td>Alto</td>
+    </tr>
+    <tr>
+      <td>Química</td>
+      <td>Biodegradación</td>
+      <td>Reducción de residuos</td>
+      <td>Medio</td>
+    </tr>
+    <tr>
+      <td>Física</td>
+      <td>Tecnologías limpias</td>
+      <td>Propuestas sostenibles</td>
+      <td>Alto</td>
+    </tr>
+    <tr>
+      <td>Matemática</td>
+      <td>Proyecciones</td>
+      <td>Modelos predictivos</td>
+      <td>Alto</td>
+    </tr>
+  </table>
+
+  <h3>6. Gráficos Elaborados</h3>
+  <p>
+    En Microsoft Word se elaboraron gráficos de barras y gráficos circulares para representar:
+  </p>
+  <ul>
+    <li>Porcentaje de participación por área.</li>
+    <li>Nivel de impacto ambiental del proyecto.</li>
+    <li>Avance del proceso de recuperación ecológica.</li>
+  </ul>
+  <p>
+    Estos gráficos permitieron interpretar los datos de forma visual, facilitando su comprensión
+    y análisis.
+  </p>
+
+  <h3>7. Análisis de Resultados</h3>
+  <p>
+    El análisis de la información presentada en tablas y gráficos evidencia que el proyecto tuvo
+    un impacto positivo tanto a nivel ambiental como educativo. La integración de varias
+    asignaturas permitió abordar la biodiversidad desde diferentes enfoques, fortaleciendo el
+    aprendizaje significativo.
+  </p>
+  <p>
+    El uso de herramientas ofimáticas fue clave para organizar la información, mejorar la
+    presentación de los datos y comunicar los resultados de manera profesional.
+  </p>
+
+  <h3>8. Conclusiones</h3>
+  <ul>
+    <li>La ofimática es una herramienta fundamental para la elaboración de informes académicos.</li>
+    <li>El uso de Word permitió estructurar correctamente la información del proyecto.</li>
+    <li>Las tablas y gráficos facilitaron el análisis de resultados.</li>
+    <li>El informe ejecutivo resume eficazmente el impacto del proyecto.</li>
+    <li>Se fortalecieron habilidades digitales esenciales para la formación estudiantil.</li>
+  </ul>
+
+  <h3>9. Conclusión Final</h3>
+  <p>
+    La elaboración de este informe ejecutivo demuestra que el uso adecuado de herramientas
+    ofimáticas no solo mejora la presentación de la información, sino que también potencia la
+    comprensión, el análisis y la comunicación de proyectos interdisciplinarios orientados a la
+    conservación de la biodiversidad.
+  </p>
+</section>
+
+
+</main>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>Proyecto interdisciplinario sobre biodiversidad – Acción por la biodiversidad</p>
+  </footer>
+
+</body>
+</html>
